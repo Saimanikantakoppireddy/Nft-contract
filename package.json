@@ -1,0 +1,15 @@
+{
+  "name": "nft-contract",
+  "version": "1.0.0",
+  "description": "ERC-721 NFT contract with tests and Docker",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test --network hardhat",
+    "coverage": "echo \"add solidity-coverage if needed\""
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "@openzeppelin/contracts": "^4.9.0",
+    "hardhat": "^2.16.0"
+  }
+}
